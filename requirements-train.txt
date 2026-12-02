@@ -1,0 +1,6 @@
+# Only needed to retrain the category classifier (python training/train.py)
+-r requirements.txt
+pandas
+faker
+pytest
+httpx
